@@ -24,31 +24,8 @@ The project uses the E-commerce Customer Behavior Dataset (Version 2), which con
 **Dataset Details:**
 - Database Name: `ecommerce_customer_behavior`
 - Table Name: `customer_behavior`
-- Total Records: 17,049 (as reported by the import wizard; SQL count verification pending)
+- Total Records: 17,049
 - Total Columns: 18
-
-**Column Information:**
-
-| Column Name | Data Type |
-|---|---|
-| Order_ID | TEXT |
-| Customer_ID | TEXT |
-| Date | TEXT |
-| Age | INT |
-| Gender | TEXT |
-| City | TEXT |
-| Product_Category | TEXT |
-| Unit_Price | DOUBLE |
-| Quantity | INT |
-| Discount_Amount | DOUBLE |
-| Total_Amount | DOUBLE |
-| Payment_Method | TEXT |
-| Device_Type | TEXT |
-| Session_Duration_Minutes | INT |
-| Pages_Viewed | INT |
-| Is_Returning_Customer | TEXT |
-| Delivery_Time_Days | INT |
-| Customer_Rating | INT |
 
 ## 5. Tools & Technologies
 - SQL (MySQL): Data exploration, cleaning, and analysis.

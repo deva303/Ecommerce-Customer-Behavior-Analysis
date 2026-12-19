@@ -1,6 +1,20 @@
 # Ecommerce-Customer-Behavior-Analysis
 End-to-end E-commerce Customer Behavior Analysis project using SQL and Power BI, focusing on data cleaning, exploratory data analysis (EDA), customer purchasing patterns, sales trends, and actionable business insights.
 
+## 2. Business Problem
+E-commerce businesses generate large amounts of customer transaction data, but without proper analysis, it becomes difficult to understand customer purchasing behavior, identify sales trends, and recognize factors influencing purchase decisions.
+The business needs insights into customer demographics, product preferences, purchase frequency, spending patterns, and customer satisfaction to improve business performance and support data-driven decision-making.
+
+## 3. Project Objectives
+- Clean and transform raw customer behavior data using SQL.
+- Perform Exploratory Data Analysis (EDA) to identify patterns and trends.
+- Analyze customer demographics and purchasing behavior.
+- Evaluate sales performance and customer spending patterns.
+- Identify popular product categories and purchasing preferences.
+- Analyze customer satisfaction and shopping trends.
+- Develop an interactive Power BI dashboard to present key performance indicators (KPIs) and business insights.
+- Provide actionable recommendations to support business decisions.
+
 ## 5. Tools & Technologies
 - SQL (MySQL): Data exploration, cleaning, and analysis.
 - Microsoft Excel: Data inspection and validation.

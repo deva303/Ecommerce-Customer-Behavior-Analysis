@@ -44,3 +44,37 @@ The project uses the E-commerce Customer Behavior Dataset (Version 2), which con
 8. Insight Generation
 9. Business Recommendations
 10. Final Presentation
+
+## 7. Data Cleaning Decisions
+
+| Data Quality Check | Decision Taken |
+|---|---|
+| Original Dataset | Preserved the original `customer_behavior` table. |
+| Working Table | Created `customer_behavior_cleaned` for data preparation. |
+| Missing Values | Checked all 18 columns; no NULL values were found. |
+| Blank Values | Checked text columns; no blank values were found. |
+| Duplicate Records | Validated exact duplicate records; none were found. |
+| Date Format | Converted the `Date` column from TEXT to DATE data type. |
+| Invalid Dates | Validated date values; no invalid dates were found. |
+| Age Validation | Checked age range and invalid values; all records were within the expected range of 18–100. |
+| Numeric Validation | Checked price, quantity, discount, revenue, session duration, page views, delivery time, and customer ratings for invalid values. |
+| Customer Rating | Verified that all ratings were within the valid range of 1–5. |
+| Returning Customer Flag | Verified that the column contained only TRUE and FALSE values. |
+| Revenue Validation | Verified the relationship: Unit Price × Quantity − Discount Amount = Total Amount, allowing a tolerance of 0.01. |
+| Discount Validation | Checked that discount amounts did not exceed gross transaction amounts. |
+
+### Final Data Quality Results
+
+- Original Records: 17,049
+- Cleaned Records: 17,049
+- Total Columns: 18
+- NULL Values: 0
+- Blank Values: 0
+- Exact Duplicate Groups: 0
+- Invalid Date Values: 0
+- Revenue Calculation Mismatches: 0
+
+### Key Cleaning Decision
+No records were deleted because the validation checks did not identify any records requiring removal. The original dataset was preserved, and only the working table's Date data type was converted.
+
+**Outcome:** The cleaned dataset was validated and prepared for SQL-based data analysis and Power BI visualization.

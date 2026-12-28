@@ -82,7 +82,7 @@ No records were deleted because the validation checks did not identify any recor
 ## 8. Power BI Dashboard
 
 ### Sales Performance Dashboard
-![Sales Performance Dashboard](Ec.png)
+![Sales Performance Dashboard](Report/Ec.png)
 
 ### Customer Behavior Dashboard
-![Customer Behavior Dashboard](Ecc.png)
+![Customer Behavior Dashboard](Report/Ecc.png)

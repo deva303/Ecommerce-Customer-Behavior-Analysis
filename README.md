@@ -76,5 +76,13 @@ The project uses the E-commerce Customer Behavior Dataset (Version 2), which con
 
 ### Key Cleaning Decision
 No records were deleted because the validation checks did not identify any records requiring removal. The original dataset was preserved, and only the working table's Date data type was converted.
-
 **Outcome:** The cleaned dataset was validated and prepared for SQL-based data analysis and Power BI visualization.
+
+
+## 8. Power BI Dashboard
+
+### Sales Performance Dashboard
+![Sales Performance Dashboard](Ec.png)
+
+### Customer Behavior Dashboard
+![Customer Behavior Dashboard](Ecc.png)

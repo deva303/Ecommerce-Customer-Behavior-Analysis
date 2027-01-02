@@ -78,6 +78,29 @@ The project uses the E-commerce Customer Behavior Dataset (Version 2), which con
 No records were deleted because the validation checks did not identify any records requiring removal. The original dataset was preserved, and only the working table's Date data type was converted.
 **Outcome:** The cleaned dataset was validated and prepared for SQL-based data analysis and Power BI visualization.
 
+## 8. Key Business Findings – Summary
+
+1. **Overall Revenue:** The dataset generated total revenue of **21.78 million** across 17,049 transaction records, with an average transaction value of **1,277.44**.
+2. **Product Category Performance:** **Electronics** was the highest revenue-generating category, contributing approximately **48.1%** of total revenue.
+3. **City Performance:** **Istanbul** recorded the highest revenue of approximately **5.65 million**, followed by Ankara and Izmir.
+4. **Payment Preferences:** **Credit Card** was the leading payment method, contributing approximately **41.6%** of total revenue.
+5. **Device Performance:** **Mobile devices** generated the highest revenue, contributing approximately **55.2%** of total revenue.
+6. **Customer Behaviour:** Returning-customer records accounted for approximately **88.1%** of total revenue. Returning customers represented **4,651 out of 5,000 unique customers**.
+7. **Customer Satisfaction:** Approximately **71.11%** of customer ratings were 4 or 5 stars, indicating a generally positive rating distribution.
+8. **Discount Analysis:** Transactions without discounts generated higher total revenue and average transaction value than discounted transactions. This is an observed difference and does not establish a causal relationship.
+9. **Session Duration:** Customers with session durations of 21+ minutes had the highest average transaction value among the three session-duration groups.
+10. **Page Engagement:** The 11–15 pages viewed group generated the highest total revenue among the page-view groups.
+
+### 💡 Business Takeaways
+
+- Electronics is a major revenue contributor and deserves focused performance monitoring.
+- Istanbul represents the strongest city-level revenue opportunity in the analysed dataset.
+- Mobile is an important revenue channel, making mobile shopping experience a key area to monitor.
+- Customer ratings are generally positive, while customer experience and delivery performance should continue to be monitored.
+- Discount strategies should be evaluated using profitability data before making decisions about their effectiveness.
+
+**Note:** The dataset covers January 2023 to March 25, 2024. March 2024 represents a partial month. The analysis is based on transaction records and does not include profit, cost, or customer acquisition data.
+
 
 ## 9. Power BI Dashboard
 

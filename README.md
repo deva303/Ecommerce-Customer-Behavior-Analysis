@@ -79,7 +79,7 @@ No records were deleted because the validation checks did not identify any recor
 **Outcome:** The cleaned dataset was validated and prepared for SQL-based data analysis and Power BI visualization.
 
 
-## 8. Power BI Dashboard
+## 9. Power BI Dashboard
 
 ### Sales Performance Dashboard
 ![Sales Performance Dashboard](Report/Ec.png)

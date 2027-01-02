@@ -91,7 +91,7 @@ No records were deleted because the validation checks did not identify any recor
 9. **Session Duration:** Customers with session durations of 21+ minutes had the highest average transaction value among the three session-duration groups.
 10. **Page Engagement:** The 11–15 pages viewed group generated the highest total revenue among the page-view groups.
 
-### 💡 Business Takeaways
+###  Business Takeaways
 
 - Electronics is a major revenue contributor and deserves focused performance monitoring.
 - Istanbul represents the strongest city-level revenue opportunity in the analysed dataset.
